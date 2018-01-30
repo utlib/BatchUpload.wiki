@@ -7,7 +7,7 @@ _Note_: Hook and filter arguments are expressed as the name of the key in the `$
 
 ## Hooks
 
-###__`batch_upload_<job_type>_job_new`__
+### __`batch_upload_<job_type>_job_new`__
 
 Hook for when a new job of the given type is started. You can use this to edit the started job or prepare other associated initializations.
 
@@ -17,7 +17,7 @@ __Arguments__:
 | --- | --- | --- |
 | `job` | `BatchUpload_Job` | The current upload job. |
 
-###__`batch_upload_<job_type>_step_form`__
+### __`batch_upload_<job_type>_step_form`__
 
 Hook for rendering the step view for working on a job of the given type.
 
@@ -30,7 +30,7 @@ __Arguments__:
 | `request` | `Zend_Controller_Request_Abstract` | The current request. |
 | `partial_assigns` | `BatchUpload_Application_DataContainer` | Variables for the current partial view. |
 
-###__`batch_upload_<job_type>_step_process`__
+### __`batch_upload_<job_type>_step_process`__
 
 Hook for processing submitted form data while working on a job of the given type.
 
@@ -46,7 +46,7 @@ __Arguments__:
 | `post` | `array` | Current value of `$_POST`. |
 | `files` | `array` | Current value of `$_FILES`. |
 
-###__`batch_upload_<job_type>_step_ajax`__
+### __`batch_upload_<job_type>_step_ajax`__
 
 Hook for receiving AJAX requests while working on a job of the given type.
 
@@ -66,7 +66,7 @@ __Arguments__:
 
 ## Filters
 
-###__`batch_upload_register_job_type`__
+### __`batch_upload_register_job_type`__
 
 __Arguments__:
 
@@ -77,7 +77,7 @@ __Arguments__:
 | `progress` | `string` | A string representation of the job's progress. |
 | `target` | `string` | A string representation of the job's target. |
 
-###__`batch_upload_<job_type>_job_row`__
+### __`batch_upload_<job_type>_job_row`__
 
 Filter for changing the appearance of the job's row on the Job Listings table.
 
