@@ -72,3 +72,9 @@ Each step for your workflow should have an associated partial view. They should 
 `views/shared/batch_upload_forms/<job_type_slug>/<step number>.php`
 
 These views may receive partial variables from the "form" hook's `partial_assigns` data container.
+
+## Rewriting Job Rows
+
+You can change how jobs of your custom workflow type appears on the Jobs Listings page by overriding the `jobRow($row)` method. `$row` is an associative array with keys as shown in the `batch_upload_<job_slug>_job_row` filter. You must return the modified row at the end of your overridden method.
+
+Note: If you wish to retain the default progress or target description in your workflow type, remember to call `$row = parent::jobRow($row);`.
