@@ -59,7 +59,7 @@ class SampleWizardsPlugin extends Omeka_Plugin_AbstractPlugin:
 
 ## Steps
 
-Implement the following methods for each step of your wizard workflow. For hook argument values, see [[Hooks and Filters]].
+Implement the following methods for each step of your wizard workflow. For hook argument values, see [Hooks and Filters](Hooks-and-Filters).
 
 * `step<n>Form($args)`: Add code for setting up the view for step _n_ here. `$args` is an associative array with keys as shown in the `batch_upload_<job_slug>_step_form` hook. If left unimplemented, the wizard will simply render the step's view.
 * `step<n>Process($args)`: Add code for processing a form submission from step _n_ here. `$args` is an associative array with keys as shown in the `batch_upload_<job_slug>_step_form` hook. If left unimplemented, the wizard will automatically move to the next step.
