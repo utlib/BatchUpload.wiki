@@ -40,7 +40,7 @@ class SampleWizardsPlugin extends Omeka_Plugin_AbstractPlugin:
         {
             $klass = "SampleWizards_" . Inflector::camelize($supported_job_type);
             $wizard = new $klass();
-            $args = $wizard->integrate($args);
+            $args = $wizard->integrate();
         }
     }
     
