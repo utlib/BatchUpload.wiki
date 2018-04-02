@@ -1,5 +1,3 @@
-Welcome to the Batch Uploader wiki!
-
 # For Administrators and End Users
 
 * [[System Requirements]]
@@ -11,3 +9,4 @@ Welcome to the Batch Uploader wiki!
 
 * [[Developing a Workflow]]
 * [[Hooks and Filters]]
+* [[Example Workflow]]
