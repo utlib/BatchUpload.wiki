@@ -1,5 +1,3 @@
-Welcome to the Batch Uploader wiki!
-
 # For Administrators and End Users
 
 * [[System Requirements]]
